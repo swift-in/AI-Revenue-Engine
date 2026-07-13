@@ -1,0 +1,20 @@
+# Secrets
+.env
+.env.local
+.env.*
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Reports
+*.pdf
+*.csv
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+dist/
