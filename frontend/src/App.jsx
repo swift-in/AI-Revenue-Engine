@@ -21,7 +21,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        `http://127.0.0.1:8000/generate-leads?query=${query}`
+        `https://ai-revenue-engine-cn5a.onrender.com/generate-leads?query=${query}`
       );
 
       setData(response.data);
@@ -42,7 +42,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        `http://127.0.0.1:8000/download-csv?query=${query}`,
+        `https://ai-revenue-engine-cn5a.onrender.com/download-csv?query=${query}`,
         {},
         {
           responseType: "blob",
@@ -75,7 +75,7 @@ function App() {
 
   try {
     const response = await axios.post(
-      `http://127.0.0.1:8000/download-pdf?query=${query}`,
+      `https://ai-revenue-engine-cn5a.onrender.com/download-pdf?query=${query}`,
       {},
       {
         responseType: "blob",
